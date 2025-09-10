@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WebGIS Sidebar Advanced</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .navbar {
+      background-color: #222;
+      color: white;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <span>📍 My WebGIS</span>
+  </div>
+
+  <!-- Filter dan Panel Lokasi dalam satu baris -->
+  <div id="filterBar">
+    <select id="provinsiSelect">
+      <option value="">-- Pilih Provinsi --</option>
+    </select>
+    <select id="kotaSelect" disabled>
+      <option value="">-- Pilih Kota/Kabupaten --</option>
+    </select>
+    <select id="kecamatanSelect" disabled>
+      <option value="">-- Pilih Kecamatan --</option>
+    </select>
+    <select id="kelurahanSelect" disabled>
+      <option value="">-- Pilih Kelurahan/Desa --</option>
+    </select>
+  </div>
+
+  <!-- Peta -->
+  <div id="map"></div>
+
+  <!-- Script -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.heat/dist/leaflet-heat.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
